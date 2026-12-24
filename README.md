@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Madhurima Reddy Marthala 👋
 
-<!--
-**MadhurimaReddyMarthala/MadhurimaReddyMarthala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Business & Data Analyst
 
-Here are some ideas to get you started:
+Integrated M.Tech Software Engineering Student | VIT-AP University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Turning Data into Business Decisions.
+
+## About Me
+
+I am passionate about business problem-solving, data-driven decision-making and leveraging technology to generate meaningful business insights.
+
+## Currently Learning
+
+- Python
+- SQL
+- Microsoft Excel
+- Power BI
+- Business & Data Analytics
+- Statistics
+- AI Automation
+
+## Areas of Interest
+
+- Business Intelligence
+- Product Analytics
+- Customer Analytics
+- Business Strategy
+- Workflow Automation
+
+## Projects
+
+Currently building my professional analytics portfolio.
+
+## Connect with Me
+
+- Email: mmr.reddy0623@gmail.com
+  
